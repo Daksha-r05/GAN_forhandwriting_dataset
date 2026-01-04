@@ -1,0 +1,6 @@
+torch
+torchvision
+matplotlib
+streamlit
+tqdm
+numpy

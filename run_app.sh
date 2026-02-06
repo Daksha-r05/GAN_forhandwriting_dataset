@@ -1,3 +1,3 @@
 #!/bin/bash
 source venv/bin/activate
-streamlit run src/app.py
+./venv/bin/streamlit run src/app.py
